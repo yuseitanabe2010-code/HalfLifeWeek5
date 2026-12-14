@@ -42,6 +42,7 @@ I worked on the firmware after, and this portion of the code connects the pc and
 ![week5code2](https://halflife.hackclub-assets.com/sessions/DRpFq7N3dxboV2y550rARcrYJQ0Bp1ow/310df30b5a91009c0039f1a8156770dfb211e870c4f29850835996abb5ec0e25.png)
 This part repeatedly checks the information coming from the PC and organizes the incoming data so it can be displayed. It prints the title of the song and artist.
 
+
 ![week5code3](https://halflife.hackclub-assets.com/sessions/DRpFq7N3dxboV2y550rARcrYJQ0Bp1ow/db1738b219692c06842f7e67c34d4fa0e1200e54ea60b230db0c1740bcc3164f.png)
 This part of the code takes the current plytime and divides it by the total length of the song, so it knows how much of the progress bar to fill. It tehn prints the progress bar, the current time, and the total time of the song.
 
